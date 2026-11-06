@@ -14,7 +14,6 @@ public class Tema4Ejercicio26 {
      * @param args the command line arguments
      */
     public static void main(String[] args) {
-        Scanner entrada=new Scanner(System.in);
         int num;
         num=pedirNum();//Llamo al método para pedir un número
         boolean primo;//Creo la constante de tipo boolean 
