@@ -9,15 +9,15 @@ package tema5ejercicio12;
  * @author alumno
  */
 public class Triangulo {
-    private double cateto1;
+    private double cateto1;//Creo los atributos del triangulo
     private double cateto2;
 
-    public Triangulo(double cateto1, double cateto2) {
+    public Triangulo(double cateto1, double cateto2) {//Construcctor por parámetros
         this.cateto1 = cateto1;
         this.cateto2 = cateto2;
     }
 
-    public double getCateto1() {
+    public double getCateto1() {//Creo los getters y los setters
         return cateto1;
     }
 

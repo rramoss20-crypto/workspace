@@ -14,15 +14,15 @@ public class Tema5Ejercicio12 {
     public static void main(String[] args) {
         Scanner teclado = new Scanner(System.in);
 
-        System.out.print("Introduce la longitud del cateto 1: ");
+        System.out.print("Introduce la longitud del cateto 1: ");//Pido la longitud de los catetos
         double c1 = teclado.nextDouble();
 
         System.out.print("Introduce la longitud del cateto 2: ");
         double c2 = teclado.nextDouble();
 
-        Triangulo miTriangulo = new Triangulo(c1, c2);
+        Triangulo miTriangulo = new Triangulo(c1, c2);//Creo un triangulo y lo inicio con los valores de los catetos
 
-        mostrarResultados(miTriangulo);
+        mostrarResultados(miTriangulo);//Llamo al método que muestra los datos de miTriangulo
 
     }
     
